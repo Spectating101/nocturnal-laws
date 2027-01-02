@@ -1,6 +1,6 @@
 {
   "schema": "nocturnal_laws_public.v1",
-  "generated_on": "2027-01-01",
+  "generated_on": "2027-01-02",
   "record_day": "2026-12-31",
   "term": 11,
   "source": {
@@ -9,6 +9,229 @@
     "license": "CC BY 4.0"
   },
   "chairs": [
+    {
+      "chair": "林月琴",
+      "chair_en": "Lin Yueh-chin",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 7,
+      "non_budget_days": 18,
+      "total_days": 22,
+      "budget_days": 4,
+      "other_law_days": 13,
+      "other_days": 5,
+      "own_bill_laws": [
+        "兒童及少年福利與權益保障法",
+        "勞動基準法",
+        "就業服務法",
+        "工會法"
+      ],
+      "laws": [
+        "兒童及少年福利與權益保障法",
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "盧縣一",
+      "chair_en": "Lu Hsien-yi",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 7,
+      "non_budget_days": 12,
+      "total_days": 14,
+      "budget_days": 2,
+      "other_law_days": 9,
+      "other_days": 3,
+      "own_bill_laws": [
+        "兒童及少年福利與權益保障法",
+        "氣候變遷因應法",
+        "就業服務法"
+      ],
+      "laws": [
+        "兒童及少年福利與權益保障法",
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "陳菁徽",
+      "chair_en": "Chen Ching-hui",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 7,
+      "non_budget_days": 5,
+      "total_days": 8,
+      "budget_days": 3,
+      "other_law_days": 4,
+      "other_days": 1,
+      "own_bill_laws": [
+        "兒童及少年福利與權益保障法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ],
+      "laws": [
+        "兒童及少年福利與權益保障法",
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "王正旭",
+      "chair_en": "Wang Cheng-hsu",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 7,
+      "non_budget_days": 2,
+      "total_days": 7,
+      "budget_days": 5,
+      "other_law_days": 2,
+      "other_days": 0,
+      "own_bill_laws": [
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ],
+      "laws": [
+        "兒童及少年福利與權益保障法",
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "劉建國",
+      "chair_en": "Liu Chien-kuo",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 6,
+      "non_budget_days": 37,
+      "total_days": 40,
+      "budget_days": 3,
+      "other_law_days": 26,
+      "other_days": 11,
+      "own_bill_laws": [],
+      "laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "廖偉翔",
+      "chair_en": "Liao Wei-hsiang",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 6,
+      "non_budget_days": 13,
+      "total_days": 13,
+      "budget_days": 0,
+      "other_law_days": 10,
+      "other_days": 3,
+      "own_bill_laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法"
+      ],
+      "laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "就業服務法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "蘇清泉",
+      "chair_en": "Su Ching-chuan",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 5,
+      "non_budget_days": 22,
+      "total_days": 27,
+      "budget_days": 5,
+      "other_law_days": 3,
+      "other_days": 19,
+      "own_bill_laws": [
+        "氣候變遷因應法",
+        "環境基本法"
+      ],
+      "laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "王育敏",
+      "chair_en": "Wang Yu-min",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 5,
+      "non_budget_days": 16,
+      "total_days": 16,
+      "budget_days": 0,
+      "other_law_days": 9,
+      "other_days": 7,
+      "own_bill_laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "工會法"
+      ],
+      "laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "醫師法",
+        "工會法"
+      ]
+    },
+    {
+      "chair": "黃秀芳",
+      "chair_en": "Huang Shiou-fang",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 5,
+      "non_budget_days": 16,
+      "total_days": 25,
+      "budget_days": 9,
+      "other_law_days": 3,
+      "other_days": 13,
+      "own_bill_laws": [
+        "勞動基準法"
+      ],
+      "laws": [
+        "勞動基準法",
+        "氣候變遷因應法",
+        "環境基本法",
+        "醫師法",
+        "工會法"
+      ]
+    },
     {
       "chair": "廖先翔",
       "chair_en": "Liao Hsien-hsiang",
@@ -53,29 +276,6 @@
       ]
     },
     {
-      "chair": "林月琴",
-      "chair_en": "Lin Yueh-chin",
-      "party": "民主進步黨",
-      "party_en": "DPP",
-      "stalled_laws": 4,
-      "non_budget_days": 18,
-      "total_days": 22,
-      "budget_days": 4,
-      "other_law_days": 13,
-      "other_days": 5,
-      "own_bill_laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "工會法"
-      ],
-      "laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "醫師法",
-        "工會法"
-      ]
-    },
-    {
       "chair": "黃建賓",
       "chair_en": "Huang Chien-pin",
       "party": "中國國民黨",
@@ -92,28 +292,6 @@
         "反滲透法",
         "集會遊行法",
         "平均地權條例"
-      ]
-    },
-    {
-      "chair": "盧縣一",
-      "chair_en": "Lu Hsien-yi",
-      "party": "中國國民黨",
-      "party_en": "KMT",
-      "stalled_laws": 4,
-      "non_budget_days": 12,
-      "total_days": 14,
-      "budget_days": 2,
-      "other_law_days": 9,
-      "other_days": 3,
-      "own_bill_laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法"
-      ],
-      "laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "醫師法",
-        "工會法"
       ]
     },
     {
@@ -139,68 +317,44 @@
       ]
     },
     {
-      "chair": "陳菁徽",
-      "chair_en": "Chen Ching-hui",
+      "chair": "翁曉玲",
+      "chair_en": "Weng Hsiao-ling",
       "party": "中國國民黨",
       "party_en": "KMT",
-      "stalled_laws": 4,
-      "non_budget_days": 5,
-      "total_days": 8,
-      "budget_days": 3,
-      "other_law_days": 4,
-      "other_days": 1,
-      "own_bill_laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "醫師法",
-        "工會法"
-      ],
-      "laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "醫師法",
-        "工會法"
-      ]
-    },
-    {
-      "chair": "王正旭",
-      "chair_en": "Wang Cheng-hsu",
-      "party": "民主進步黨",
-      "party_en": "DPP",
-      "stalled_laws": 4,
-      "non_budget_days": 2,
-      "total_days": 7,
+      "stalled_laws": 3,
+      "non_budget_days": 32,
+      "total_days": 37,
       "budget_days": 5,
-      "other_law_days": 2,
-      "other_days": 0,
+      "other_law_days": 17,
+      "other_days": 15,
       "own_bill_laws": [
-        "就業服務法",
-        "醫師法",
-        "工會法"
+        "少年事件處理法",
+        "國民法官法"
       ],
       "laws": [
-        "兒童及少年福利與權益保障法",
-        "就業服務法",
-        "醫師法",
-        "工會法"
+        "少年事件處理法",
+        "公務員服務法",
+        "國民法官法"
       ]
     },
     {
-      "chair": "劉建國",
-      "chair_en": "Liu Chien-kuo",
+      "chair": "莊瑞雄",
+      "chair_en": "Chuang Jui-hsiung",
       "party": "民主進步黨",
       "party_en": "DPP",
       "stalled_laws": 3,
-      "non_budget_days": 37,
-      "total_days": 40,
-      "budget_days": 3,
-      "other_law_days": 26,
+      "non_budget_days": 28,
+      "total_days": 37,
+      "budget_days": 9,
+      "other_law_days": 17,
       "other_days": 11,
-      "own_bill_laws": [],
+      "own_bill_laws": [
+        "少年事件處理法"
+      ],
       "laws": [
-        "就業服務法",
-        "醫師法",
-        "工會法"
+        "少年事件處理法",
+        "公務員服務法",
+        "國民法官法"
       ]
     },
     {
@@ -245,26 +399,6 @@
       ]
     },
     {
-      "chair": "廖偉翔",
-      "chair_en": "Liao Wei-hsiang",
-      "party": "中國國民黨",
-      "party_en": "KMT",
-      "stalled_laws": 3,
-      "non_budget_days": 13,
-      "total_days": 13,
-      "budget_days": 0,
-      "other_law_days": 10,
-      "other_days": 3,
-      "own_bill_laws": [
-        "就業服務法"
-      ],
-      "laws": [
-        "就業服務法",
-        "醫師法",
-        "工會法"
-      ]
-    },
-    {
       "chair": "洪毓祥",
       "chair_en": "Hung Yu-hsiang",
       "party": "台灣民眾黨",
@@ -298,6 +432,24 @@
         "政黨法",
         "集會遊行法",
         "平均地權條例"
+      ]
+    },
+    {
+      "chair": "陳昭姿",
+      "chair_en": "Chen Chao-tzu",
+      "party": "台灣民眾黨",
+      "party_en": "TPP",
+      "stalled_laws": 3,
+      "non_budget_days": 7,
+      "total_days": 12,
+      "budget_days": 5,
+      "other_law_days": 4,
+      "other_days": 3,
+      "own_bill_laws": [],
+      "laws": [
+        "少年事件處理法",
+        "公務員服務法",
+        "國民法官法"
       ]
     },
     {
@@ -341,40 +493,21 @@
       ]
     },
     {
-      "chair": "翁曉玲",
-      "chair_en": "Weng Hsiao-ling",
-      "party": "中國國民黨",
-      "party_en": "KMT",
-      "stalled_laws": 2,
-      "non_budget_days": 26,
-      "total_days": 31,
-      "budget_days": 5,
-      "other_law_days": 14,
-      "other_days": 12,
-      "own_bill_laws": [
-        "少年事件處理法",
-        "國民法官法"
-      ],
-      "laws": [
-        "少年事件處理法",
-        "國民法官法"
-      ]
-    },
-    {
-      "chair": "蘇清泉",
-      "chair_en": "Su Ching-chuan",
-      "party": "中國國民黨",
-      "party_en": "KMT",
-      "stalled_laws": 2,
-      "non_budget_days": 22,
-      "total_days": 27,
-      "budget_days": 5,
-      "other_law_days": 3,
-      "other_days": 19,
+      "chair": "張雅琳",
+      "chair_en": "Chang Ya-lin",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 3,
+      "non_budget_days": 3,
+      "total_days": 9,
+      "budget_days": 6,
+      "other_law_days": 2,
+      "other_days": 1,
       "own_bill_laws": [],
       "laws": [
-        "醫師法",
-        "工會法"
+        "少年事件處理法",
+        "公務員服務法",
+        "國民法官法"
       ]
     },
     {
@@ -397,25 +530,6 @@
       ]
     },
     {
-      "chair": "莊瑞雄",
-      "chair_en": "Chuang Jui-hsiung",
-      "party": "民主進步黨",
-      "party_en": "DPP",
-      "stalled_laws": 2,
-      "non_budget_days": 19,
-      "total_days": 26,
-      "budget_days": 7,
-      "other_law_days": 14,
-      "other_days": 5,
-      "own_bill_laws": [
-        "少年事件處理法"
-      ],
-      "laws": [
-        "少年事件處理法",
-        "國民法官法"
-      ]
-    },
-    {
       "chair": "謝衣鳯",
       "chair_en": "Hsieh Yi-feng",
       "party": "中國國民黨",
@@ -430,42 +544,6 @@
       "laws": [
         "個人資料保護法",
         "多層次傳銷管理法"
-      ]
-    },
-    {
-      "chair": "黃秀芳",
-      "chair_en": "Huang Shiou-fang",
-      "party": "民主進步黨",
-      "party_en": "DPP",
-      "stalled_laws": 2,
-      "non_budget_days": 16,
-      "total_days": 22,
-      "budget_days": 6,
-      "other_law_days": 3,
-      "other_days": 13,
-      "own_bill_laws": [],
-      "laws": [
-        "醫師法",
-        "工會法"
-      ]
-    },
-    {
-      "chair": "王育敏",
-      "chair_en": "Wang Yu-min",
-      "party": "中國國民黨",
-      "party_en": "KMT",
-      "stalled_laws": 2,
-      "non_budget_days": 13,
-      "total_days": 13,
-      "budget_days": 0,
-      "other_law_days": 9,
-      "other_days": 4,
-      "own_bill_laws": [
-        "工會法"
-      ],
-      "laws": [
-        "醫師法",
-        "工會法"
       ]
     },
     {
@@ -525,40 +603,6 @@
       ]
     },
     {
-      "chair": "陳昭姿",
-      "chair_en": "Chen Chao-tzu",
-      "party": "台灣民眾黨",
-      "party_en": "TPP",
-      "stalled_laws": 2,
-      "non_budget_days": 7,
-      "total_days": 12,
-      "budget_days": 5,
-      "other_law_days": 4,
-      "other_days": 3,
-      "own_bill_laws": [],
-      "laws": [
-        "少年事件處理法",
-        "國民法官法"
-      ]
-    },
-    {
-      "chair": "張雅琳",
-      "chair_en": "Chang Ya-lin",
-      "party": "民主進步黨",
-      "party_en": "DPP",
-      "stalled_laws": 2,
-      "non_budget_days": 3,
-      "total_days": 9,
-      "budget_days": 6,
-      "other_law_days": 2,
-      "other_days": 1,
-      "own_bill_laws": [],
-      "laws": [
-        "少年事件處理法",
-        "國民法官法"
-      ]
-    },
-    {
       "chair": "高金素梅",
       "chair_en": "Kao Chin Su-mei",
       "party": "無黨籍",
@@ -575,6 +619,40 @@
       ]
     },
     {
+      "chair": "吳宗憲",
+      "chair_en": "Wu Tsung-hsien",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 18,
+      "total_days": 20,
+      "budget_days": 2,
+      "other_law_days": 10,
+      "other_days": 8,
+      "own_bill_laws": [],
+      "laws": [
+        "公務員服務法"
+      ]
+    },
+    {
+      "chair": "羅廷瑋",
+      "chair_en": "Lo Ting-wei",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 16,
+      "total_days": 20,
+      "budget_days": 4,
+      "other_law_days": 13,
+      "other_days": 3,
+      "own_bill_laws": [
+        "教師法"
+      ],
+      "laws": [
+        "教師法"
+      ]
+    },
+    {
       "chair": "吳琪銘",
       "chair_en": "Wu Chi-ming",
       "party": "民主進步黨",
@@ -588,6 +666,106 @@
       "own_bill_laws": [],
       "laws": [
         "政黨法"
+      ]
+    },
+    {
+      "chair": "賴士葆",
+      "chair_en": "Lai Shyh-Bao",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 10,
+      "total_days": 13,
+      "budget_days": 3,
+      "other_law_days": 6,
+      "other_days": 4,
+      "own_bill_laws": [
+        "預算法"
+      ],
+      "laws": [
+        "預算法"
+      ]
+    },
+    {
+      "chair": "賴惠員",
+      "chair_en": "Lai Hui-yuan",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 1,
+      "non_budget_days": 10,
+      "total_days": 17,
+      "budget_days": 7,
+      "other_law_days": 7,
+      "other_days": 3,
+      "own_bill_laws": [],
+      "laws": [
+        "預算法"
+      ]
+    },
+    {
+      "chair": "李坤城",
+      "chair_en": "Lee Kuen-cheng",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 1,
+      "non_budget_days": 9,
+      "total_days": 12,
+      "budget_days": 3,
+      "other_law_days": 3,
+      "other_days": 6,
+      "own_bill_laws": [
+        "預算法"
+      ],
+      "laws": [
+        "預算法"
+      ]
+    },
+    {
+      "chair": "吳秉叡",
+      "chair_en": "Wu Ping-jui",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 1,
+      "non_budget_days": 9,
+      "total_days": 15,
+      "budget_days": 6,
+      "other_law_days": 4,
+      "other_days": 5,
+      "own_bill_laws": [],
+      "laws": [
+        "預算法"
+      ]
+    },
+    {
+      "chair": "林思銘",
+      "chair_en": "Lin Szu-ming",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 9,
+      "total_days": 12,
+      "budget_days": 3,
+      "other_law_days": 5,
+      "other_days": 4,
+      "own_bill_laws": [],
+      "laws": [
+        "預算法"
+      ]
+    },
+    {
+      "chair": "李彥秀",
+      "chair_en": "Lee Yen-hsiu",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 8,
+      "total_days": 15,
+      "budget_days": 7,
+      "other_law_days": 7,
+      "other_days": 1,
+      "own_bill_laws": [],
+      "laws": [
+        "預算法"
       ]
     },
     {
@@ -641,6 +819,40 @@
       ]
     },
     {
+      "chair": "陳培瑜",
+      "chair_en": "Chen Pei-yu",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 1,
+      "non_budget_days": 4,
+      "total_days": 9,
+      "budget_days": 5,
+      "other_law_days": 2,
+      "other_days": 2,
+      "own_bill_laws": [
+        "教師法"
+      ],
+      "laws": [
+        "教師法"
+      ]
+    },
+    {
+      "chair": "伍麗華Saidhai‧Tahovecahe",
+      "chair_en": "Wu Li-hua",
+      "party": "民主進步黨",
+      "party_en": "DPP",
+      "stalled_laws": 1,
+      "non_budget_days": 4,
+      "total_days": 8,
+      "budget_days": 4,
+      "other_law_days": 1,
+      "other_days": 3,
+      "own_bill_laws": [],
+      "laws": [
+        "教師法"
+      ]
+    },
+    {
       "chair": "邱議瑩",
       "chair_en": "Chiu Yi-ying",
       "party": "民主進步黨",
@@ -656,6 +868,42 @@
       ],
       "laws": [
         "多層次傳銷管理法"
+      ]
+    },
+    {
+      "chair": "伍麗華Saidhai Tahovecahe",
+      "chair_en": "Wu Li-hua",
+      "party": "",
+      "party_en": "",
+      "stalled_laws": 1,
+      "non_budget_days": 2,
+      "total_days": 2,
+      "budget_days": 0,
+      "other_law_days": 2,
+      "other_days": 0,
+      "own_bill_laws": [
+        "教師法"
+      ],
+      "laws": [
+        "教師法"
+      ]
+    },
+    {
+      "chair": "葉元之",
+      "chair_en": "Yeh Yuan-chih",
+      "party": "中國國民黨",
+      "party_en": "KMT",
+      "stalled_laws": 1,
+      "non_budget_days": 2,
+      "total_days": 11,
+      "budget_days": 9,
+      "other_law_days": 1,
+      "other_days": 1,
+      "own_bill_laws": [
+        "教師法"
+      ],
+      "laws": [
+        "教師法"
       ]
     },
     {
@@ -696,6 +944,159 @@
     }
   ],
   "laws": [
+    {
+      "id": "law-8db60007",
+      "name": "預算法",
+      "name_en": "Budget Act",
+      "committee": "財政委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 26,
+      "in_committee": 15,
+      "first_bill": "2024-02-20",
+      "cabinet_draft": "",
+      "cabinet_drafts_year_before": 0,
+      "passed": [],
+      "days_on_law": 1,
+      "days_since": 95,
+      "last_or_first_day": "2025-03-24",
+      "hearings": [
+        {
+          "day": "2025-03-24",
+          "chair": "賴士葆",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2025032172/details?meetingDate=114/03/24"
+        }
+      ],
+      "chairs": [
+        {
+          "chair": "賴士葆",
+          "chair_en": "Lai Shyh-Bao",
+          "party": "中國國民黨",
+          "days": 13,
+          "budget": 3,
+          "other": 4,
+          "other_laws": 6,
+          "own_bills": 5,
+          "top_laws_taken_up": [
+            "貨物稅條例",
+            "加值型及非加值型營業稅法",
+            "納稅者權利保護法",
+            "金融機構合併法",
+            "所得稅法"
+          ]
+        },
+        {
+          "chair": "賴惠員",
+          "chair_en": "Lai Hui-yuan",
+          "party": "民主進步黨",
+          "days": 17,
+          "budget": 7,
+          "other": 3,
+          "other_laws": 7,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "保險法",
+            "國際金融業務條例",
+            "證券投資人及期貨交易人保護法",
+            "國家金融安定基金設置及管理條例",
+            "證券交易稅條例",
+            "貨物稅條例"
+          ]
+        },
+        {
+          "chair": "林思銘",
+          "chair_en": "Lin Szu-ming",
+          "party": "中國國民黨",
+          "days": 12,
+          "budget": 3,
+          "other": 4,
+          "other_laws": 5,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "使用牌照稅法",
+            "海關進口稅則",
+            "銀行法"
+          ]
+        },
+        {
+          "chair": "李坤城",
+          "chair_en": "Lee Kuen-cheng",
+          "party": "民主進步黨",
+          "days": 12,
+          "budget": 3,
+          "other": 6,
+          "other_laws": 3,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "財政收支劃分法",
+            "財政收支劃分法第十六條之一未分配款運用暫行條例",
+            "國家金融安定基金設置及管理條例"
+          ]
+        },
+        {
+          "chair": "吳秉叡",
+          "chair_en": "Wu Ping-jui",
+          "party": "民主進步黨",
+          "days": 15,
+          "budget": 6,
+          "other": 5,
+          "other_laws": 4,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "遺產及贈與稅法",
+            "娛樂稅法",
+            "會計師法",
+            "證券交易稅條例",
+            "土地稅法",
+            "房屋稅條例"
+          ]
+        },
+        {
+          "chair": "李彥秀",
+          "chair_en": "Lee Yen-hsiu",
+          "party": "中國國民黨",
+          "days": 15,
+          "budget": 7,
+          "other": 1,
+          "other_laws": 7,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "虛擬資產服務法",
+            "所得稅法",
+            "海關進口稅則"
+          ]
+        },
+        {
+          "chair": "輪值",
+          "chair_en": "Rotating duty",
+          "party": "",
+          "days": 1,
+          "budget": 1,
+          "other": 0,
+          "other_laws": 0,
+          "own_bills": 0,
+          "top_laws_taken_up": []
+        },
+        {
+          "chair": "林德福",
+          "chair_en": "Lin Te-fu",
+          "party": "中國國民黨",
+          "days": 10,
+          "budget": 10,
+          "other": 0,
+          "other_laws": 0,
+          "own_bills": 1,
+          "top_laws_taken_up": []
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 50,
+        "other_laws_passed": 3,
+        "median_days_to_pass": 434,
+        "max_waiting_other_law": 95
+      }
+    },
     {
       "id": "law-af611723",
       "name": "兒童及少年福利與權益保障法",
@@ -902,6 +1303,194 @@
         "other_laws_passed": 11,
         "median_days_to_pass": 532,
         "max_waiting_other_law": 50
+      }
+    },
+    {
+      "id": "law-aa019f4d",
+      "name": "勞動基準法",
+      "name_en": "Labor Standards Act",
+      "committee": "社會福利及衛生環境委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 55,
+      "in_committee": 53,
+      "first_bill": "2024-03-01",
+      "cabinet_draft": "",
+      "cabinet_drafts_year_before": 0,
+      "passed": [],
+      "days_on_law": 4,
+      "days_since": 147,
+      "last_or_first_day": "2024-05-29",
+      "hearings": [
+        {
+          "day": "2024-05-13",
+          "chair": "王育敏",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2024050969/details?meetingDate=113/05/13"
+        },
+        {
+          "day": "2024-05-15",
+          "chair": "王育敏",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2024050968/details?meetingDate=113/05/15"
+        },
+        {
+          "day": "2024-05-27",
+          "chair": "王育敏",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2024052313/details?meetingDate=113/05/27"
+        },
+        {
+          "day": "2024-05-29",
+          "chair": "王育敏",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2024052314/details?meetingDate=113/05/29"
+        }
+      ],
+      "chairs": [
+        {
+          "chair": "王育敏",
+          "chair_en": "Wang Yu-min",
+          "party": "中國國民黨",
+          "days": 3,
+          "budget": 0,
+          "other": 1,
+          "other_laws": 2,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "老人福利法",
+            "就業服務法"
+          ]
+        },
+        {
+          "chair": "黃秀芳",
+          "chair_en": "Huang Shiou-fang",
+          "party": "民主進步黨",
+          "days": 13,
+          "budget": 6,
+          "other": 7,
+          "other_laws": 0,
+          "own_bills": 1,
+          "top_laws_taken_up": []
+        },
+        {
+          "chair": "蘇清泉",
+          "chair_en": "Su Ching-chuan",
+          "party": "中國國民黨",
+          "days": 27,
+          "budget": 5,
+          "other": 19,
+          "other_laws": 3,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "壯世代政策與產業發展促進法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "劉建國",
+          "chair_en": "Liu Chien-kuo",
+          "party": "民主進步黨",
+          "days": 40,
+          "budget": 3,
+          "other": 11,
+          "other_laws": 26,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "兒童托育服務法",
+            "兒童托育多元服務法",
+            "身心障礙者權益保障法",
+            "病人自主權利法",
+            "職業安全衛生法",
+            "全民健康保險資料管理條例"
+          ]
+        },
+        {
+          "chair": "廖偉翔",
+          "chair_en": "Liao Wei-hsiang",
+          "party": "中國國民黨",
+          "days": 13,
+          "budget": 0,
+          "other": 3,
+          "other_laws": 10,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "外送平台管理暨從業人員權益保障法",
+            "噪音管制法",
+            "勞工保險條例",
+            "外送員權益保障及外送平臺管理法",
+            "外送平臺管理暨從業人員權益保障法",
+            "外送平臺管理暨從業人員及合作商家權益保障法"
+          ]
+        },
+        {
+          "chair": "盧縣一",
+          "chair_en": "Lu Hsien-yi",
+          "party": "中國國民黨",
+          "days": 14,
+          "budget": 2,
+          "other": 3,
+          "other_laws": 9,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "國民年金法",
+            "醫療法",
+            "臺灣未來帳戶特別條例",
+            "臺灣兒童及少年投資儲蓄帳戶條例",
+            "失智症基本法"
+          ]
+        },
+        {
+          "chair": "林月琴",
+          "chair_en": "Lin Yueh-chin",
+          "party": "民主進步黨",
+          "days": 22,
+          "budget": 4,
+          "other": 5,
+          "other_laws": 13,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "就業保險法",
+            "性別平等工作法",
+            "廢棄物清理法",
+            "菸害防制法",
+            "兒童及少年福利與權益保障法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "陳菁徽",
+          "chair_en": "Chen Ching-hui",
+          "party": "中國國民黨",
+          "days": 8,
+          "budget": 3,
+          "other": 1,
+          "other_laws": 4,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "失智症基本法",
+            "國民年金法",
+            "癌症防治法"
+          ]
+        },
+        {
+          "chair": "王正旭",
+          "chair_en": "Wang Cheng-hsu",
+          "party": "民主進步黨",
+          "days": 7,
+          "budget": 5,
+          "other": 0,
+          "other_laws": 2,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "人工生殖法"
+          ]
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 101,
+        "other_laws_passed": 8,
+        "median_days_to_pass": 686,
+        "max_waiting_other_law": 134
       }
     },
     {
@@ -1421,6 +2010,464 @@
         "other_laws_passed": 10,
         "median_days_to_pass": 430,
         "max_waiting_other_law": 56
+      }
+    },
+    {
+      "id": "law-5b5fb41f",
+      "name": "教師法",
+      "name_en": "Teachers Act",
+      "committee": "教育及文化委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 33,
+      "in_committee": 18,
+      "first_bill": "2024-03-15",
+      "cabinet_draft": "",
+      "cabinet_drafts_year_before": 0,
+      "passed": [],
+      "days_on_law": 1,
+      "days_since": 50,
+      "last_or_first_day": "2026-04-01",
+      "hearings": [
+        {
+          "day": "2026-04-01",
+          "chair": "伍麗華Saidhai Tahovecahe",
+          "url": "https://ppg.ly.gov.tw/ppg/sittings/2026033096/details?meetingDate=115/04/01"
+        }
+      ],
+      "chairs": [
+        {
+          "chair": "羅廷瑋",
+          "chair_en": "Lo Ting-wei",
+          "party": "中國國民黨",
+          "days": 20,
+          "budget": 4,
+          "other": 3,
+          "other_laws": 13,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "電子競技運動發展基本法",
+            "原子能法",
+            "文化資產保存法",
+            "國民體育法",
+            "大學法",
+            "高級中等教育法"
+          ]
+        },
+        {
+          "chair": "伍麗華Saidhai‧Tahovecahe",
+          "chair_en": "Wu Li-hua",
+          "party": "民主進步黨",
+          "days": 8,
+          "budget": 4,
+          "other": 3,
+          "other_laws": 1,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "大學法"
+          ]
+        },
+        {
+          "chair": "伍麗華Saidhai Tahovecahe",
+          "chair_en": "Wu Li-hua",
+          "party": "",
+          "days": 2,
+          "budget": 0,
+          "other": 0,
+          "other_laws": 2,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "國民體育法",
+            "偏遠地區學校教育發展條例",
+            "原住民族學校法"
+          ]
+        },
+        {
+          "chair": "陳培瑜",
+          "chair_en": "Chen Pei-yu",
+          "party": "民主進步黨",
+          "days": 9,
+          "budget": 5,
+          "other": 2,
+          "other_laws": 2,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "國民體育法",
+            "偏遠地區學校教育發展條例"
+          ]
+        },
+        {
+          "chair": "葉元之",
+          "chair_en": "Yeh Yuan-chih",
+          "party": "中國國民黨",
+          "days": 11,
+          "budget": 9,
+          "other": 1,
+          "other_laws": 1,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "國民轉介教育條例"
+          ]
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 60,
+        "other_laws_passed": 7,
+        "median_days_to_pass": 651,
+        "max_waiting_other_law": 71
+      }
+    },
+    {
+      "id": "law-add867bc",
+      "name": "氣候變遷因應法",
+      "name_en": "Climate Change Response Act",
+      "committee": "社會福利及衛生環境委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 43,
+      "in_committee": 41,
+      "first_bill": "2024-03-15",
+      "cabinet_draft": "2026-12-18",
+      "cabinet_drafts_year_before": 60,
+      "passed": [],
+      "days_on_law": 0,
+      "days_since": 172,
+      "last_or_first_day": "2024-03-15",
+      "hearings": [],
+      "chairs": [
+        {
+          "chair": "王育敏",
+          "chair_en": "Wang Yu-min",
+          "party": "中國國民黨",
+          "days": 16,
+          "budget": 0,
+          "other": 7,
+          "other_laws": 9,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "勞動基準法",
+            "就業服務法",
+            "兒童及少年性剝削防制條例",
+            "中高齡者及高齡者就業促進法",
+            "工會法",
+            "老人福利法"
+          ]
+        },
+        {
+          "chair": "黃秀芳",
+          "chair_en": "Huang Shiou-fang",
+          "party": "民主進步黨",
+          "days": 25,
+          "budget": 9,
+          "other": 13,
+          "other_laws": 3,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "再生醫療法",
+            "再生醫療製劑條例",
+            "再生醫療發展法",
+            "再生醫療製劑管理條例"
+          ]
+        },
+        {
+          "chair": "蘇清泉",
+          "chair_en": "Su Ching-chuan",
+          "party": "中國國民黨",
+          "days": 27,
+          "budget": 5,
+          "other": 19,
+          "other_laws": 3,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "壯世代政策與產業發展促進法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "劉建國",
+          "chair_en": "Liu Chien-kuo",
+          "party": "民主進步黨",
+          "days": 40,
+          "budget": 3,
+          "other": 11,
+          "other_laws": 26,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "兒童托育服務法",
+            "兒童托育多元服務法",
+            "身心障礙者權益保障法",
+            "病人自主權利法",
+            "職業安全衛生法",
+            "全民健康保險資料管理條例"
+          ]
+        },
+        {
+          "chair": "廖偉翔",
+          "chair_en": "Liao Wei-hsiang",
+          "party": "中國國民黨",
+          "days": 13,
+          "budget": 0,
+          "other": 3,
+          "other_laws": 10,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "外送平台管理暨從業人員權益保障法",
+            "噪音管制法",
+            "勞工保險條例",
+            "外送員權益保障及外送平臺管理法",
+            "外送平臺管理暨從業人員權益保障法",
+            "外送平臺管理暨從業人員及合作商家權益保障法"
+          ]
+        },
+        {
+          "chair": "盧縣一",
+          "chair_en": "Lu Hsien-yi",
+          "party": "中國國民黨",
+          "days": 14,
+          "budget": 2,
+          "other": 3,
+          "other_laws": 9,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "國民年金法",
+            "醫療法",
+            "臺灣未來帳戶特別條例",
+            "臺灣兒童及少年投資儲蓄帳戶條例",
+            "失智症基本法"
+          ]
+        },
+        {
+          "chair": "林月琴",
+          "chair_en": "Lin Yueh-chin",
+          "party": "民主進步黨",
+          "days": 22,
+          "budget": 4,
+          "other": 5,
+          "other_laws": 13,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "就業保險法",
+            "性別平等工作法",
+            "廢棄物清理法",
+            "菸害防制法",
+            "兒童及少年福利與權益保障法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "陳菁徽",
+          "chair_en": "Chen Ching-hui",
+          "party": "中國國民黨",
+          "days": 8,
+          "budget": 3,
+          "other": 1,
+          "other_laws": 4,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "失智症基本法",
+            "國民年金法",
+            "癌症防治法"
+          ]
+        },
+        {
+          "chair": "王正旭",
+          "chair_en": "Wang Cheng-hsu",
+          "party": "民主進步黨",
+          "days": 7,
+          "budget": 5,
+          "other": 0,
+          "other_laws": 2,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "人工生殖法"
+          ]
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 101,
+        "other_laws_passed": 8,
+        "median_days_to_pass": 686,
+        "max_waiting_other_law": 134
+      }
+    },
+    {
+      "id": "law-bff24811",
+      "name": "環境基本法",
+      "name_en": "Environmental Basic Act",
+      "committee": "社會福利及衛生環境委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 32,
+      "in_committee": 30,
+      "first_bill": "2024-03-15",
+      "cabinet_draft": "2026-12-18",
+      "cabinet_drafts_year_before": 60,
+      "passed": [],
+      "days_on_law": 0,
+      "days_since": 172,
+      "last_or_first_day": "2024-03-15",
+      "hearings": [],
+      "chairs": [
+        {
+          "chair": "王育敏",
+          "chair_en": "Wang Yu-min",
+          "party": "中國國民黨",
+          "days": 16,
+          "budget": 0,
+          "other": 7,
+          "other_laws": 9,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "勞動基準法",
+            "就業服務法",
+            "兒童及少年性剝削防制條例",
+            "中高齡者及高齡者就業促進法",
+            "工會法",
+            "老人福利法"
+          ]
+        },
+        {
+          "chair": "黃秀芳",
+          "chair_en": "Huang Shiou-fang",
+          "party": "民主進步黨",
+          "days": 25,
+          "budget": 9,
+          "other": 13,
+          "other_laws": 3,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "再生醫療法",
+            "再生醫療製劑條例",
+            "再生醫療發展法",
+            "再生醫療製劑管理條例"
+          ]
+        },
+        {
+          "chair": "蘇清泉",
+          "chair_en": "Su Ching-chuan",
+          "party": "中國國民黨",
+          "days": 27,
+          "budget": 5,
+          "other": 19,
+          "other_laws": 3,
+          "own_bills": 2,
+          "top_laws_taken_up": [
+            "壯世代政策與產業發展促進法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "劉建國",
+          "chair_en": "Liu Chien-kuo",
+          "party": "民主進步黨",
+          "days": 40,
+          "budget": 3,
+          "other": 11,
+          "other_laws": 26,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "兒童托育服務法",
+            "兒童托育多元服務法",
+            "身心障礙者權益保障法",
+            "病人自主權利法",
+            "職業安全衛生法",
+            "全民健康保險資料管理條例"
+          ]
+        },
+        {
+          "chair": "廖偉翔",
+          "chair_en": "Liao Wei-hsiang",
+          "party": "中國國民黨",
+          "days": 13,
+          "budget": 0,
+          "other": 3,
+          "other_laws": 10,
+          "own_bills": 1,
+          "top_laws_taken_up": [
+            "外送平台管理暨從業人員權益保障法",
+            "噪音管制法",
+            "勞工保險條例",
+            "外送員權益保障及外送平臺管理法",
+            "外送平臺管理暨從業人員權益保障法",
+            "外送平臺管理暨從業人員及合作商家權益保障法"
+          ]
+        },
+        {
+          "chair": "盧縣一",
+          "chair_en": "Lu Hsien-yi",
+          "party": "中國國民黨",
+          "days": 14,
+          "budget": 2,
+          "other": 3,
+          "other_laws": 9,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "國民年金法",
+            "醫療法",
+            "臺灣未來帳戶特別條例",
+            "臺灣兒童及少年投資儲蓄帳戶條例",
+            "失智症基本法"
+          ]
+        },
+        {
+          "chair": "林月琴",
+          "chair_en": "Lin Yueh-chin",
+          "party": "民主進步黨",
+          "days": 22,
+          "budget": 4,
+          "other": 5,
+          "other_laws": 13,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "就業保險法",
+            "性別平等工作法",
+            "廢棄物清理法",
+            "菸害防制法",
+            "兒童及少年福利與權益保障法",
+            "人工生殖法"
+          ]
+        },
+        {
+          "chair": "陳菁徽",
+          "chair_en": "Chen Ching-hui",
+          "party": "中國國民黨",
+          "days": 8,
+          "budget": 3,
+          "other": 1,
+          "other_laws": 4,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "失智症基本法",
+            "國民年金法",
+            "癌症防治法"
+          ]
+        },
+        {
+          "chair": "王正旭",
+          "chair_en": "Wang Cheng-hsu",
+          "party": "民主進步黨",
+          "days": 7,
+          "budget": 5,
+          "other": 0,
+          "other_laws": 2,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "食品安全衛生管理法",
+            "人工生殖法"
+          ]
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 101,
+        "other_laws_passed": 8,
+        "median_days_to_pass": 686,
+        "max_waiting_other_law": 134
       }
     },
     {
@@ -2590,6 +3637,117 @@
         "other_laws_passed": 7,
         "median_days_to_pass": 392,
         "max_waiting_other_law": 47
+      }
+    },
+    {
+      "id": "law-e3d366c9",
+      "name": "公務員服務法",
+      "name_en": "Civil Servant Service Act",
+      "committee": "司法及法制委員會",
+      "tracked_since": "2027-01-01",
+      "verdict": "room",
+      "has_room": true,
+      "waiting": 2,
+      "in_committee": 1,
+      "first_bill": "2025-04-11",
+      "cabinet_draft": "",
+      "cabinet_drafts_year_before": 0,
+      "passed": [],
+      "days_on_law": 0,
+      "days_since": 115,
+      "last_or_first_day": "2025-04-11",
+      "hearings": [],
+      "chairs": [
+        {
+          "chair": "莊瑞雄",
+          "chair_en": "Chuang Jui-hsiung",
+          "party": "民主進步黨",
+          "days": 37,
+          "budget": 9,
+          "other": 11,
+          "other_laws": 17,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "國家海洋科技營運中心設置條例",
+            "國家中醫研究院設置條例",
+            "國家醫療科技評估中心設置條例",
+            "衛生福利部中央健康保險署組織法",
+            "衛生福利部兒少及家庭支持署組織法",
+            "衛生福利部組織法"
+          ]
+        },
+        {
+          "chair": "吳宗憲",
+          "chair_en": "Wu Tsung-hsien",
+          "party": "中國國民黨",
+          "days": 20,
+          "budget": 2,
+          "other": 8,
+          "other_laws": 10,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "刑事訴訟法",
+            "中華民國刑法",
+            "內政部新住民發展署組織法",
+            "內政部組織法",
+            "公務人員考績法",
+            "公務人員任用法"
+          ]
+        },
+        {
+          "chair": "翁曉玲",
+          "chair_en": "Weng Hsiao-ling",
+          "party": "中國國民黨",
+          "days": 37,
+          "budget": 5,
+          "other": 15,
+          "other_laws": 17,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "刑事訴訟法",
+            "法院組織法",
+            "中華民國刑法",
+            "公立學校教職員退休資遣撫卹條例",
+            "中華民國刑法施行法",
+            "公務人員退休資遣撫卹法"
+          ]
+        },
+        {
+          "chair": "張雅琳",
+          "chair_en": "Chang Ya-lin",
+          "party": "民主進步黨",
+          "days": 9,
+          "budget": 6,
+          "other": 1,
+          "other_laws": 2,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "公務人員考試法",
+            "公務人員任用法",
+            "公教人員保險法"
+          ]
+        },
+        {
+          "chair": "陳昭姿",
+          "chair_en": "Chen Chao-tzu",
+          "party": "台灣民眾黨",
+          "days": 12,
+          "budget": 5,
+          "other": 3,
+          "other_laws": 4,
+          "own_bills": 0,
+          "top_laws_taken_up": [
+            "公務人員考績法",
+            "教師待遇條例",
+            "中華民國刑法"
+          ]
+        }
+      ],
+      "comparison": {
+        "other_laws_in_committee": 235,
+        "other_laws_passed": 18,
+        "median_days_to_pass": 220,
+        "max_waiting_other_law": 246
       }
     },
     {
